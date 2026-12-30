@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Online Hospital Management System</h1>
+    <p>Welcome to Our Hospital</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#patient">Patient Registration</a>
+    <a href="#doctor">Doctors</a>
+    <a href="#appointment">Appointments</a>
+    <a href="#records">Records</a>
+</nav>
+
+<section id="home">
+    <h2>Hospital Management System</h2>
+    <p>
+        Manage patients, doctors and appointments
+        easily through our online system.
+    </p>
+</section>
+
+<section id="patient">
+
+    <h2>Patient Registration</h2>
+
+    <input type="text" id="pname"
+    placeholder="Patient Name">
+
+    <input type="number" id="age"
+    placeholder="Patient Age">
+
+    <select id="gender">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <input type="tel" id="phone"
+    placeholder="Phone Number">
+
+    <button onclick="addPatient()">
+        Register Patient
+    </button>
+
+</section>
+
+<section id="doctor">
+
+    <h2>Our Doctors</h2>
+
+    <div class="doctor-box">
+        <h3>Dr. Ravi Kumar</h3>
+        <p>Cardiologist</p>
+    </div>
+
+    <div class="doctor-box">
+        <h3>Dr. Sita Devi</h3>
+        <p>Dermatologist</p>
+    </div>
+
+    <div class="doctor-box">
+        <h3>Dr. Arun</h3>
+        <p>General Physician</p>
+    </div>
+
+</section>
+
+<section id="appointment">
+
+    <h2>Book Appointment</h2>
+
+    <input type="text" id="apname"
+    placeholder="Patient Name">
+
+    <select id="doctorName">
+        <option value="">Select Doctor</option>
+        <option>Dr. Ravi Kumar</option>
+        <option>Dr. Sita Devi</option>
+        <option>Dr. Arun</option>
+    </select>
+
+    <input type="date" id="appDate">
+
+    <input type="time" id="appTime">
+
+    <button onclick="bookAppointment()">
+        Book Appointment
+    </button>
+
+</section>
+
+<section id="records">
+
+    <h2>Patient Records</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Phone</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="patientList"></tbody>
+    </table>
+
+    <h2>Appointment Records</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Patient</th>
+                <th>Doctor</th>
+                <th>Date</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+
+        <tbody id="appointmentList"></tbody>
+    </table>
+
+</section>
+
+<footer>
+    <p>Online Hospital Management System</p>
+    <p>Copyright © 2026 All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
